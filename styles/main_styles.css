@@ -2717,3 +2717,125 @@ address span
 	margin-left: 6px;
 	margin-right: 1px;
 }
+
+/* APK Badge */
+.apk-badge-img
+{
+	height: 46px;
+	width: auto;
+	display: inline-block;
+	transition: opacity 0.3s ease;
+}
+.apk-badge-img:hover
+{
+	opacity: 0.85;
+}
+.footer-apk-badge
+{
+	display: flex;
+	justify-content: center;
+	padding-bottom: 40px;
+}
+.footer-apk-badge .apk-badge-img
+{
+	height: 100px;
+	padding-bottom: 10px;
+}
+.header-extra .apk-badge-img
+{
+	height: 60px;
+	border: 2px solid #F0FFE4;
+	border-radius: 8px;
+}
+
+/* APK Download Popup */
+.apk-popup-overlay
+{
+	position: fixed;
+	inset: 0;
+	z-index: 9999;
+	background-color: rgba(9, 35, 66, 0.75);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+	backdrop-filter: blur(4px);
+}
+.apk-popup-overlay[hidden]
+{
+	display: none;
+}
+.apk-popup-card
+{
+	position: relative;
+	background-color: #092342;
+	border-radius: 20px;
+	padding: 48px 40px 40px;
+	max-width: 400px;
+	width: 100%;
+	text-align: center;
+	border: 1px solid rgba(240,255,228,0.2);
+	box-shadow: 0 24px 60px rgba(0,0,0,0.4);
+}
+.apk-popup-close
+{
+	position: absolute;
+	top: 16px;
+	right: 20px;
+	background: none;
+	border: none;
+	font-size: 28px;
+	line-height: 1;
+	color: rgba(255,255,255,0.5);
+	cursor: pointer;
+	transition: color 200ms ease;
+	padding: 0;
+}
+.apk-popup-close:hover
+{
+	color: #F0FFE4;
+}
+.apk-popup-eyebrow
+{
+	font-family: var(--font2);
+	font-size: 13px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.1em;
+	color: var(--color-red);
+	margin-bottom: 10px;
+}
+.apk-popup-title
+{
+	font-family: var(--font1);
+	font-size: 28px;
+	font-weight: 600;
+	color: #F0FFE4;
+	margin-bottom: 14px;
+	line-height: 1.2;
+}
+.apk-popup-desc
+{
+	font-family: var(--font2);
+	font-size: 16px;
+	color: rgba(255,255,255,0.6);
+	margin-bottom: 28px;
+	line-height: 1.5;
+}
+.apk-popup-badge-link
+{
+	display: inline-block;
+}
+.apk-popup-badge
+{
+	height: 64px;
+	width: auto;
+	border: 2px solid #F0FFE4;
+	border-radius: 10px;
+	transition: opacity 200ms ease, transform 200ms ease;
+}
+.apk-popup-badge:hover
+{
+	opacity: 0.85;
+	transform: scale(1.03);
+}

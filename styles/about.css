@@ -1961,3 +1961,34 @@ address span
 	margin-left: 6px;
 	margin-right: 1px;
 }
+
+/* APK Badge */
+.apk-badge-img
+{
+	height: 46px;
+	width: auto;
+	display: inline-block;
+	transition: opacity 0.3s ease;
+}
+.apk-badge-img:hover
+{
+	opacity: 0.85;
+}
+.footer-apk-badge
+{
+	display: flex;
+	justify-content: center;
+	padding-bottom: 40px;
+}
+
+.footer-apk-badge .apk-badge-img
+{
+	height: 100px;
+	padding-bottom: 10px;
+}
+.header-extra .apk-badge-img
+{
+height: 60px;
+border: 2px solid #F0FFE4;
+border-radius: 8px;
+}

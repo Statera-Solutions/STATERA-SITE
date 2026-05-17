@@ -48,6 +48,7 @@
             <div class="header-extra">
                 <a href="contact.html#contact_form" class="header-button">Join Now!</a>
 				<a href="https://app.staterasolutionsltd.com/" class="header-button">Login</a>
+				<a href="https://staterasolutionsltd.com/apk/latest" target="_blank" rel="noopener noreferrer"><img src="Download Android APK Badge.svg" alt="Download Android APK" class="apk-badge-img"></a>
             </div>
 
             <!-- Hamburger button -->
@@ -353,6 +354,11 @@
     <footer class="footer" id="footer">
         <div class="container">
             <div class="row footer_row">
+                <div class="col-12 footer-apk-badge">
+                    <a href="https://staterasolutionsltd.com/apk/latest" target="_blank" rel="noopener noreferrer"><img src="Download Android APK Badge.svg" alt="Download Android APK" class="apk-badge-img"></a>
+                </div>
+            </div>
+            <div class="row footer_row">
                 <div class="col-lg-6 footer_content_col">
                     <article class="footer_content" aria-label="Footer Info">
                         <div class="logo">
@@ -420,6 +426,19 @@
     </footer>
 </div>
 
+<!-- APK Download Popup -->
+<div id="apk-popup" class="apk-popup-overlay" role="dialog" aria-modal="true" aria-labelledby="apk-popup-title" hidden>
+    <div class="apk-popup-card">
+        <button class="apk-popup-close" id="apk-popup-close" aria-label="Close">&times;</button>
+        <p class="apk-popup-eyebrow">Available now</p>
+        <h2 class="apk-popup-title" id="apk-popup-title">Get the STATERA App</h2>
+        <p class="apk-popup-desc">Track performance, view player profiles, and stay connected right from your phone.</p>
+        <a href="https://staterasolutionsltd.com/apk/latest" class="apk-popup-badge-link" target="_blank" rel="noopener noreferrer">
+            <img src="Download Android APK Badge.svg" alt="Download Android APK" class="apk-popup-badge">
+        </a>
+    </div>
+</div>
+
 <script src="js/jquery-3.6.4.min.js"></script>
 <script src="styles/bootstrap-5.3.3/popper.js"></script>
 <script src="styles/bootstrap-5.3.3/bootstrap.min.js"></script>
@@ -431,5 +450,21 @@
 <script src="plugins/photoswipe/photoswipe-lightbox.umd.min.js"></script>
 <script src="plugins/lity-2.4.1/lity.min.js"></script>
 <script src="js/custom.js"></script>
+<script>
+    (function() {
+        var isMobile = /Android/i.test(navigator.userAgent);
+        if (isMobile) {
+            var popup = document.getElementById('apk-popup');
+            var closeBtn = document.getElementById('apk-popup-close');
+            popup.removeAttribute('hidden');
+            closeBtn.addEventListener('click', function() {
+                popup.setAttribute('hidden', '');
+            });
+            popup.addEventListener('click', function(e) {
+                if (e.target === popup) popup.setAttribute('hidden', '');
+            });
+        }
+    })();
+</script>
 </body>
 </html>
