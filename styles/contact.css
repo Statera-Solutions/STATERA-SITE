@@ -810,7 +810,7 @@ body.no-scroll
 {
 	width: 48px;
 	height: 48px;
-	margin-right: 8px;
+	margin-right: 2px;
 }
 .header-logo span span
 {
@@ -818,14 +818,10 @@ body.no-scroll
 }
 .main-nav
 {
-	position: absolute;
-	left: 50%;
-	top: 50%;
-	-webkit-transform: translate(-50%, -50%);
-	-moz-transform: translate(-50%, -50%);
-	-ms-transform: translate(-50%, -50%);
-	-o-transform: translate(-50%, -50%);
-	transform: translate(-50%, -50%);
+	flex: 1;
+	display: flex;
+	justify-content: center;
+	align-items: center;
 }
 .main-nav ul
 {
@@ -879,6 +875,14 @@ body.no-scroll
 .main-nav ul li a:hover::after
 {
 	width: 100%;
+}
+.header-extra
+{
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 12px;
+	flex-shrink: 0;
 }
 .header-button
 {
